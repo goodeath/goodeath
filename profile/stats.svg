@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Alex Boa Morte's GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 7, Total Commits  : 4280, Total PRs: 14, Total Issues: 17, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 7, Total Commits  : 4289, Total PRs: 18, Total Issues: 17, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 161.25753622141082;
+        stroke-dashoffset: 158.45273188673403;
       }
     }
   
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >14</text>
+      >18</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
